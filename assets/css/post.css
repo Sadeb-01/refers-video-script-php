@@ -1,0 +1,311 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    background-color: #fff !important;
+    align-items: center;
+    justify-content: center;
+}
+
+.parent {
+    width: 800px;
+    margin: 160px 0 80px;
+    border-radius: 5px;
+    text-transform: capitalize;
+    /* box-shadow: 2px 2px 14px #00000026; */
+}
+.data{
+    padding: 16px 20px;
+}
+
+.banner-add-parent-mt {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.banner-add-parent-mb {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0px 0px 20px !important;
+}
+
+.banner-add {
+    display: flex;
+    font-size: 22px;
+    font-weight: 900;
+    color: #fff;
+    /* background-color: #F44336; */
+    background-color: #000;
+    height: 130px;
+    letter-spacing: .4px;
+    width: 100%;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#category,
+input {
+    padding: 10px;
+    width: 100%;
+}
+#progress-status{
+    color: red;
+    font-weight: 600;
+    display: none;
+}
+.div-header {
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #00000026;
+}
+
+.div-header h2 {
+    font-size: 14px;
+    font-weight: 600;
+
+}
+
+.Selecting-btn-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.Selecting-btn-div span {
+    font-size: 12px;
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+.thumbnail-parent {
+    position: relative;
+}
+
+.thumbnail-area {
+    background-position: center;
+    background-size: cover;
+    height: 320px;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.image {
+    margin-bottom: 40px;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    border-radius: 50%;
+    background-color: #eeeeee6b;
+    align-items: center;
+    justify-content: center;
+}
+
+.image img {
+    width: 40%;
+    opacity: 50%;
+}
+
+.parent h3 {
+    line-height: 1.6;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.parent p {
+    line-height: 1.6;
+    font-size: 12px;
+    font-weight: 600;
+    color: #00000082;
+    margin-bottom: 20px;
+}
+
+.uploadbtn-div p {
+    margin: 0;
+    font-size: 12px;
+}
+
+.uploadingfeature span {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 39px;
+    flex: none;
+    padding: 10px 14px;
+    border: 1px solid #00000085;
+}
+
+.parent button {
+    border: 0;
+    outline: 0;
+    background-color: transparent;
+    /* color: #fff; */
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 39px;
+    padding: 15px 33px;
+    padding: 10px 14px;
+    flex: none;
+    border: 1px solid #00000085;
+}
+
+/* .text-area-post {
+    border-bottom: 1px solid #00000026;
+} */
+
+.text-area-post textarea {
+    resize: none;
+    width: 100%;
+    border: 0;
+    outline: 0;
+    padding: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.uploadbtn-div {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.text-area-post textarea::placeholder {
+    color: #00000082;
+}
+
+.mini-feature-btn {
+    position: absolute;
+    right: 10px;
+    bottom: 15px;
+}
+
+.small-icon-update-feature {
+    height: 40px;
+    width: 40px;
+    margin: 0;
+    background-color: #fff;
+}
+
+.small-icon-update-feature img {
+    width: 60%;
+}
+
+/* responsive css design  */
+
+
+@media only screen and (max-width:1600px) {
+    .parent {
+        width: 750px;
+    }
+}
+
+@media only screen and (max-width:1440px) {
+    .parent {
+        width: 700px;
+    }
+}
+
+@media only screen and (max-width:1220px) {
+    .parent {
+        width: 650px;
+    }
+
+    .image {
+        margin-bottom: 50px;
+        width: 100px;
+        height: 100px;
+    }
+
+    .parent button {
+        font-size: 13px;
+        padding: 12px 26px;
+    }
+}
+
+@media only screen and (max-width:920px) {
+    .parent {
+        width: 600px;
+    }
+
+    .parent button {
+        font-size: 13px;
+        padding: 12px 20px;
+    }
+}
+
+@media only screen and (max-width:920px) {
+    .parent {
+        width: 500px;
+    }
+
+    .parent button {
+        font-size: 13px;
+        padding: 12px 20px;
+    }
+}
+
+@media only screen and (max-width:620px) {
+    .parent {
+        width: 400px;
+    }
+
+    .parent button {
+        font-size: 12px;
+        padding: 12px 18px;
+    }
+
+    .uploadbtn-div {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .uploadbtn {
+        margin-top: 10px;
+        align-self: flex-end;
+    }
+
+    .parent h3 {
+        font-size: 13px;
+    }
+}
+
+@media only screen and (max-width:520px) {
+    .parent {
+        width: 350px;
+    }
+
+}
+
+@media only screen and (max-width:440px) {
+    .parent {
+        width: 320px;
+        flex: none;
+    }
+
+    .parent p {
+        max-width: 85%;
+    }
+
+}
+
+
+/* Alhamdulilah done  */

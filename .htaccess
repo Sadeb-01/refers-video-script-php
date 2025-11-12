@@ -1,0 +1,30 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  RewriteRule ^watch/(.*)/(.*)$ watch.php?v=$1&v_url=$2 [NC,L]
+  RewriteRule ^results/(.*)$ results.php?search=$1 [NC,L]
+  RewriteRule ^pages/(.*)$ pages.php?page_url=$1 [NC,L]
+
+  
+  # Check if there is a "page" query parameter in the URL
+  RewriteCond %{QUERY_STRING} page=([0-9]+)
+  # Rewrite the URL while preserving the "page" query parameter
+  RewriteRule ^user/(.*)$ user.php?profile_id=$1&page=%1 [NC,L]
+  # Handle the case where there is no "page" query parameter (default to page=1)
+  RewriteCond %{QUERY_STRING} !page=([0-9]+)
+  RewriteRule ^user/(.*)$ user.php?profile_id=$1&page=1 [NC,L]
+
+
+  # Check if there is a "page" query parameter in the URL
+  RewriteCond %{QUERY_STRING} page=([0-9]+)
+  # Rewrite the URL while preserving the "page" query parameter
+  RewriteRule ^category/(.*)$ currentcategory.php?category=$1&page=%1 [NC,L]
+  # Handle the case where there is no "page" query parameter (default to page=1)
+  RewriteCond %{QUERY_STRING} !page=([0-9]+)
+  RewriteRule ^category/(.*)$ currentcategory.php?category=$1&page=1 [NC,L]
+
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^([^\.]+)$ $1.php [NC,L]
+
+</IfModule>

@@ -1,0 +1,16 @@
+# Exclude user-uploaded content
+uploads/
+
+# Exclude database configuration file (assuming it's here)
+includes/config.php
+database/config.php
+
+# Exclude database dump files
+*.sql
+
+# Exclude vendor directories if using Composer (good practice)
+vendor/
+
+# Exclude temporary files
+*.log
+*.tmp
